@@ -1,0 +1,68 @@
+.dock-container{
+    display:flex;
+    gap:16px;
+    justify-content:center;
+    align-items:center;
+
+    padding:12px;
+
+    background:rgba(255,255,255,.04);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:22px;
+
+    width:fit-content;
+
+    margin:auto;
+}
+
+.dock{
+
+    width:58px;
+
+    height:58px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:18px;
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.35s;
+
+    transform-origin:bottom;
+
+}
+
+.github{
+
+    background:linear-gradient(135deg,#303030,#111);
+
+}
+
+.linkedin{
+
+    background:linear-gradient(135deg,#0A66C2,#004182);
+
+}
+
+.gmail{
+
+    background:linear-gradient(135deg,#EA4335,#C5221F);
+
+}
+
+.dock:hover{
+
+    transform:translateY(-10px) scale(1.12);
+
+}

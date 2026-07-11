@@ -1,0 +1,50 @@
+.cursor-dot{
+    width:10px;
+    height:10px;
+    background:#D8C9AE;
+    border-radius:50%;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    pointer-events:none;
+
+    transform:translate(-50%,-50%);
+    z-index:999999;
+
+    box-shadow:0 0 18px #D8C9AE;
+}
+
+.cursor-ring{
+
+    width:42px;
+    height:42px;
+
+    border:2px solid rgba(216,201,174,.7);
+
+    border-radius:50%;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    pointer-events:none;
+
+    transform:translate(-50%,-50%);
+
+    transition:
+    width .25s,
+    height .25s,
+    border-color .25s;
+
+    z-index:999998;
+}
+
+.cursor-ring.clicked{
+
+    width:28px;
+    height:28px;
+
+    border-color:#C2CBD3;
+}
