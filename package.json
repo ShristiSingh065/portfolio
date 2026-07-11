@@ -18,9 +18,7 @@
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "react-icons": "^5.7.0",
-    "react-parallax-tilt": "^1.7.333",
-    "react-tsparticles": "^2.12.2",
-    "tsparticles": "^4.3.2"
+    "react-parallax-tilt": "^1.7.333"
   },
   "devDependencies": {
     "@types/react": "^19.2.17",
