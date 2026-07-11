@@ -8,7 +8,7 @@ import Education from './components/Education';
 import Certifications from './components/Certifications';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
-import Particles from "./components/Particles";
+import particles from "./components/particles";
 import CurrentTech from "./components/CurrentTech";
 import './App.css';
 import CustomCursor from "./components/CustomCursor";
