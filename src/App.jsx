@@ -62,7 +62,7 @@ export default function App() {
     zIndex: -10,
   }}
 >
-  <Particles />
+  <particles />
 </div>
 
     <CustomCursor />
