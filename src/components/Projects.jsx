@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ExternalLink, Filter, Code } from 'lucide-react';
 import './Projects.css';
-import StarBorder from "../components/StarBorder";
+
 const Github = ({ size = 20, ...props }) => (
   <svg
     viewBox="0 0 24 24"
@@ -129,12 +129,9 @@ export default function Projects() {
         {/* Projects Grid */}
         <div className="projects-grid grid-3">
           {filteredProjects.map(proj => (
-            <StarBorder
+            <article
             key={proj.id}
-            as="article"
             className="project-card glass-panel card-premium"
-            color="#7c5cff"
-            speed="5s"
             >
               
               {/* Dynamic Gradient SVG Thumbnail (Lighthouse friendly, high visual quality) */}
@@ -185,7 +182,7 @@ export default function Projects() {
                 </div>
               </div>
 
-            </StarBorder>
+            </article>
           ))}
         </div>
       </div>
