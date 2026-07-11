@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { Code, Brain, BarChart, Settings, Check } from 'lucide-react';
 import './Skills.css';
-import "./StarBorder.css";
 export default function Skills() {
   const [hoveredSkill, setHoveredSkill] = useState(null);
 
